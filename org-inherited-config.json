@@ -13,5 +13,7 @@
   ],
   "automerge": true,
   "automergeType": "pr",
-  "platformAutomerge": false
+  "platformAutomerge": false,
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 0
 }
