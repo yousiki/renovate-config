@@ -5,7 +5,7 @@ app is installed on all repositories and reads `org-inherited-config.json`
 from here, so a new repository needs no setup:
 
 - No onboarding PR and no `renovate.json` required.
-- Updates arrive on Monday mornings (Asia/Shanghai). Minor and patch
+- Updates arrive every morning (before 09:00 Asia/Shanghai). Minor and patch
   updates come grouped in one PR; each major gets its own.
 - Every update PR, majors and GitHub Actions included, is merged by
   Renovate once all of the PR's checks pass. A repository without any CI
