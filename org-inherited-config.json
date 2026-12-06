@@ -12,7 +12,7 @@
   ],
   "timezone": "Asia/Shanghai",
   "schedule": [
-    "before 9am every day"
+    "before 9am"
   ],
   "automerge": true,
   "automergeType": "pr",
