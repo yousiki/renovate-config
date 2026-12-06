@@ -1,5 +1,8 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": [
+    "Account-wide defaults for every yousiki repository; see README.md."
+  ],
   "onboarding": false,
   "requireConfig": "optional",
   "extends": [
